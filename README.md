@@ -1,33 +1,41 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2000&pause=500&color=00FF00&background=000000&center=false&vCenter=true&multiline=true&repeat=false&width=1200&height=250&lines=INITIATING+SYSTEM+BOOT...;%5BOK%5D+Loading+kernel%3A+SIVA_RAJA_S+v1.0;%5BOK%5D+Mounting+curiosity.drv;%5BOK%5D+Checking+dependencies...+Python+%E2%9C%93+Django+%E2%9C%93+PostgreSQL+%E2%9C%93+AI/ML+%E2%9C%93;%5BOK%5D+Scanning+for+purpose.exe...+NOT+FOUND;%5BWARN%5D+Purpose+still+compiling...+62%25;%5BOK%5D+Loading+module%3A+self_taught.core;%5BOK%5D+No+formal+path+detected.+Manual+override.;%5BOK%5D+User+identity+confirmed%3A+BUILDER;%5BOK%5D+Boot+sequence+complete.+Welcome+back.)](https://git.io/typing-svg)
-
----
+ ---
 
 <div align="center">
 
 # SIVA RAJA
-### *A system still being written*
 
 </div>
 
-Every `git commit` is me learning a little more about what I'm actually good at — and what I actually want.
 
-Running log.
-
-```
+```text
 SIVA-RAJA@github:~$ whoami
 > a self-taught builder
 
 SIVA-RAJA@github:~$ cat status.log
 > Learning. Breaking things. Fixing them. Repeat.
 
-SIVA-RAJA@github:~$ cat next_goal.txt
-> undefined
-
 SIVA-RAJA@github:~$ ./run_life.sh
 > Status: Running... (no crashes yet)
 ```
 
-<br>
+---
+
+### Open Source Contributions
+
+Merged upstream pull requests across open-source projects:
+
+| Repository | Contribution | Type | Pull Request |
+| :--- | :--- | :--- | :--- |
+| [**encode/django-rest-framework**](https://github.com/encode/django-rest-framework) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#10122` · Merged](https://github.com/encode/django-rest-framework/pull/10122) |
+| [**python-humanize/humanize**](https://github.com/python-humanize/humanize) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#550` · Merged](https://github.com/python-humanize/humanize/pull/550) |
+
+<details>
+<summary><code>git log --merges --stat</code> — Contribution notes</summary>
+
+- **Django REST Framework (`#10122`)** — Contributed Tamil (`ta`) translation strings upstream to `encode/django-rest-framework`.
+- **python-humanize (`#550`)** — Contributed Tamil (`ta`) localization support upstream to `python-humanize/humanize`.
+
+</details>
 
 ---
 
@@ -39,10 +47,4 @@ SIVA-RAJA@github:~$ ./run_life.sh
 ![Snake animation](https://raw.githubusercontent.com/SIVA-RAJA/SIVA-RAJA/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![Snake animation](https://raw.githubusercontent.com/SIVA-RAJA/SIVA-RAJA/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
-<br>
-
 ---
-
-*Still compiling. Still curious. Check back — this system updates itself.*
-
-</div>
