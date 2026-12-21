@@ -19,7 +19,7 @@ SIVA-RAJA@github:~$ ./run_life.sh
 
 ### Open Source Contributions
 
-Merged upstream pull requests across open-source projects (auto-synced daily):
+Merged upstream pull requests across open-source projects:
 
 <!-- OSS_TABLE_START -->
 
