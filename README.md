@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# SIVA RAJA
+# SIVA RAJA S
 
 </div>
 
@@ -28,15 +28,7 @@ Merged upstream pull requests across open-source projects:
 | :--- | :--- | :--- | :--- |
 | [**encode/django-rest-framework**](https://github.com/encode/django-rest-framework) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#10122` · Merged](https://github.com/encode/django-rest-framework/pull/10122) |
 | [**python-humanize/humanize**](https://github.com/python-humanize/humanize) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#550` · Merged](https://github.com/python-humanize/humanize/pull/550) |
-
-<details>
-<summary><code>git log --merges --stat</code> — Contribution notes</summary>
-
-- **Django REST Framework (`#10122`)** — Contributed Tamil (`ta`) translation strings upstream to `encode/django-rest-framework`.
-- **python-humanize (`#550`)** — Contributed Tamil (`ta`) localization support upstream to `python-humanize/humanize`.
-
-</details>
-
+| [**material-extensions/vscode-material-icon-theme**](https://github.com/material-extensions/vscode-material-icon-theme) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#3696` · Merged](https://github.com/material-extensions/vscode-material-icon-theme/pull/3696) |
 ---
 
 ### 🌐 The Grid
