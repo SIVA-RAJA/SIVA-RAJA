@@ -1,4 +1,4 @@
-name: Update Profile
+name: Update Open Source Table
 
 on:
   schedule:
@@ -24,16 +24,13 @@ jobs:
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python .github/scripts/update_oss.py
 
-      - name: Advance Conway's Game of Life
-        run: python .github/scripts/update_life.py
-
       - name: Commit and push changes
         run: |
           git config user.name github_actions
           git config user.email github-action@github.com
-          git add README.md assets/
+          git add README.md
           if ! git diff --cached --quiet; then
-            git commit -m "Update OSS table and Life state"
+            git commit -m "Update Open Source Contributions table"
             git pull --rebase origin main
             git push
           fi

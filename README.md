@@ -15,10 +15,6 @@ SIVA-RAJA@github:~$ ./run_life.sh
 > Status: Running... (no crashes yet)
 ```
 
-<pre><code>SIVA-RAJA@github:~$ ls -la
-drwxr-xr-x  <a href="projects/README.md">projects/</a>
--rw-r--r--  <a href="pings.log">pings.log</a></code></pre>
-
 ---
 
 ### Open Source Contributions
@@ -46,14 +42,3 @@ Merged upstream pull requests across open-source projects (auto-synced daily):
 ![Snake animation](https://raw.githubusercontent.com/SIVA-RAJA/SIVA-RAJA/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
 ---
-
-![Conway's Game of Life](assets/life-dark.svg#gh-dark-mode-only)
-![Conway's Game of Life](assets/life-light.svg#gh-light-mode-only)
-
-### `/var/log/pings.log` — [send a ping](https://github.com/SIVA-RAJA/SIVA-RAJA/issues/new?template=ping.yml)
-
-<!-- PINGS_START -->
-```text
-[2026-12-21] @SIVA-RAJA: system initialized.
-```
-<!-- PINGS_END -->
