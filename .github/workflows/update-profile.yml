@@ -2,7 +2,7 @@ name: Update Open Source Table
 
 on:
   schedule:
-    - cron: "30 0 * * *"
+    - cron: "30 18 * * *" # 12:00 AM IST (18:30 UTC) daily
   workflow_dispatch:
 
 permissions:
