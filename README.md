@@ -25,6 +25,8 @@ Merged upstream pull requests across open-source projects:
 
 | Repository | Contribution | Type | Pull Request |
 | :--- | :--- | :--- | :--- |
+| [**Alfredredbird/tookie-osint**](https://github.com/Alfredredbird/tookie-osint) | Bugfix/web UI | Bug Fix | [`#125` · Merged](https://github.com/Alfredredbird/tookie-osint/pull/125) |
+| [**Alfredredbird/tookie-osint**](https://github.com/Alfredredbird/tookie-osint) | Add Tamil language support and update README | Localization | [`#124` · Merged](https://github.com/Alfredredbird/tookie-osint/pull/124) |
 | [**encode/django-rest-framework**](https://github.com/encode/django-rest-framework) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#10122` · Merged](https://github.com/encode/django-rest-framework/pull/10122) |
 | [**python-humanize/humanize**](https://github.com/python-humanize/humanize) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#550` · Merged](https://github.com/python-humanize/humanize/pull/550) |
 | [**material-extensions/vscode-material-icon-theme**](https://github.com/material-extensions/vscode-material-icon-theme) | Added Tamil (`ta` · தமிழ்) language translation | Localization | [`#3696` · Merged](https://github.com/material-extensions/vscode-material-icon-theme/pull/3696) |
